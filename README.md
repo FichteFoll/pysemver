@@ -27,6 +27,7 @@ Example usages:
     >>> SemSel(">1.7.0 || 1.6.9+b.111 - 1.6.9+b.113").matches(SemVer("1.7.12+b.133"),
     ... SemVer("1.6.9+b.112"), SemVer("1.6.10"))
     [SemVer("1.7.12+b.133"), SemVer("1.6.9+b.112")]
+    Note: `SemVer.satisfies` returns a boolean, while `SemSel.matches` returns a list of matching versions.
     >>> min(_)
     SemVer("1.6.9+b.112")
     >>> _.patch
